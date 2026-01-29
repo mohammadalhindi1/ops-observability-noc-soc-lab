@@ -38,7 +38,7 @@ The lab is designed to demonstrate **how an Operations Engineer thinks**, not ju
 ---
 
 ## Repository Structure
-
+```
 ops-observability-noc-soc-lab/
 ├── docker-compose.yml
 ├── prometheus/
