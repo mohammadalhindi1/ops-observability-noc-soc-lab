@@ -85,113 +85,65 @@ docker compose up -d
 ```
 
 Access Points
-
 Nginx: http://localhost:8080
-
 Prometheus: http://localhost:9090
-
 Alertmanager: http://localhost:9093
-
 Grafana: http://localhost:3000
  (admin / admin)
 
 Operational Workflow (How Incidents Are Handled)
-
 Detection – Alert fired by Prometheus
-
 Validation – Confirm impact via health checks and dashboards
-
 Investigation – Inspect logs and metrics in Grafana
-
 Mitigation – Restart service, clean resources, or rollback changes
-
 Recovery – Verify service restoration
-
 Documentation – Write incident report and RCA
-
 Prevention – Implement controls to avoid recurrence
-
 Incident Simulations Included
 
 Each incident contains a full RCA document:
-
 INC-001 – Nginx service down
-
 INC-002 – High CPU usage
-
 INC-003 – Disk usage high / disk full
-
 INC-004 – DNS resolution failure
-
 INC-005 – HTTP 5xx error spike
 
 Each incident includes:
-
 What happened
-
 Impact
-
 Timeline
-
 Root Cause Analysis (RCA)
-
 Fix
-
 Prevention
 
 Runbooks
-
 Runbooks provide step-by-step actions for on-call engineers when alerts fire, including:
-
 Immediate checks
-
 Mitigation steps
-
 Escalation criteria
-
 Post-incident actions
-
 See the runbooks/ directory.
 
 Automation Scripts
-
 healthcheck.sh – Validates service availability
-
 restart_service.sh – Restarts failed services
-
 generate_load.sh – Simulates CPU pressure
-
 fill_disk.sh – Simulates disk exhaustion
-
 break_dns.sh – Simulates DNS failure
-
 These scripts are used to trigger incidents and practice response.
 
 What This Project Demonstrates
-
 Monitoring vs Logging and how to use both together
-
 Alert design (thresholds, duration, severity)
-
 Incident response workflows
-
 Root Cause Analysis (RCA) writing
-
 Operational thinking and escalation
-
 Preventive engineering practices
 
 Interview Readiness
-
 After completing this lab, I can confidently explain:
-
 How incidents are detected and handled
-
 How alerts are tuned to reduce noise
-
 How logs and metrics are correlated
-
 How RCAs are written and used for prevention
-
 How Operations teams maintain service reliability
-ذذذ
