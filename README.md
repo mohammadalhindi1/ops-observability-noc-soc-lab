@@ -147,3 +147,13 @@ How alerts are tuned to reduce noise
 How logs and metrics are correlated
 How RCAs are written and used for prevention
 How Operations teams maintain service reliability
+
+---
+
+## Author
+
+**Mohammad Alhindi**  
+Cloud Computing Graduate | NOC / SOC / DevOps Enthusiast  
+
+- GitHub: https://github.com/mohammadalhindi1
+- LinkedIn: www.linkedin.com/in/mohammad-alhendi13
